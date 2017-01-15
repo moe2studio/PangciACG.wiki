@@ -6,7 +6,7 @@
 
 **WeCenterMobile API**
 
-[View On Download](https://github.com/ifLab/WeCenterMobile-Api)
+[View On Github](https://github.com/ifLab/WeCenterMobile-Api)
 
 **WeCenter 3.1.9**
 
